@@ -1,0 +1,34 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background-color: #1E232A; color: #e9ecef; overflow-x: hidden; }
+  ::selection { background-color: rgba(255,107,0,0.3); color: #ffffff; }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #15191f; }
+  ::-webkit-scrollbar-thumb { background: #3d4650; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #5a6570; }
+  :focus-visible { outline: 2px solid #FF6B00; outline-offset: 2px; border-radius: 4px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border-width: 0; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; height: auto; }
+}
+
+@layer components {
+  .container-custom { @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .section-padding { @apply py-20 sm:py-24 lg:py-32; }
+  .heading-1 { @apply text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl; }
+  .heading-2 { @apply text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl; }
+  .heading-3 { @apply text-2xl font-semibold tracking-tight sm:text-3xl; }
+  .body-text { @apply text-base leading-relaxed text-slate-400; }
+  .body-text-lg { @apply text-lg leading-relaxed text-slate-400; }
+  .btn-primary { @apply inline-flex items-center justify-center rounded-full bg-orange-500 px-8 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-orange-400 hover:shadow-lg hover:shadow-orange-500/25 active:scale-95; }
+  .btn-secondary { @apply inline-flex items-center justify-center rounded-full border border-slate-600 px-8 py-4 text-sm font-semibold text-slate-200 transition-all duration-300 hover:bg-slate-800 hover:border-slate-500 active:scale-95; }
+  .btn-accent { @apply inline-flex items-center justify-center rounded-full bg-amber-500 px-8 py-4 text-sm font-semibold text-slate-900 transition-all duration-300 hover:bg-amber-400 hover:shadow-lg hover:shadow-amber-500/25 active:scale-95; }
+  .card { @apply rounded-2xl border border-slate-700/50 bg-slate-800/50 backdrop-blur-sm transition-all duration-500 hover:border-slate-600/50 hover:bg-slate-800/80; }
+  .text-gradient { @apply bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent; }
+  .text-gradient-orange { @apply bg-gradient-to-r from-orange-400 to-amber-500 bg-clip-text text-transparent; }
+}

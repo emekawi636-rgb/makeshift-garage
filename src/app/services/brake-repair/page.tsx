@@ -1,0 +1,6 @@
+﻿import { Metadata } from 'next'
+import Link from 'next/link'
+export const metadata: Metadata = { title: 'Brake Repair', description: 'Complete brake repair service in Indianapolis. Pad replacement, rotor resurfacing, fluid flush, and full brake inspection.' }
+export default function Page() {
+  return <main className="pt-32"><section className="container-custom py-16"><h1 className="heading-1 font-display text-white text-center mb-6">Brake Repair</h1><div className="max-w-3xl mx-auto"><p className="body-text-lg mb-8">Your brakes are the most critical safety system in your vehicle. At Makeshift Garage, we provide comprehensive brake services to ensure your vehicle stops safely every time.</p><ul className="space-y-4 mb-12">{['Complete brake system inspection','Brake pad and shoe replacement','Rotor resurfacing or replacement','Brake fluid flush and replacement','Caliper repair and replacement','ABS diagnostics and repair'].map(i => <li key={i} className="flex items-start gap-3 text-slate-300"><span className="text-orange-500 mt-1">✓</span><span>{i}</span></li>)}</ul><div className="text-center"><Link href="/booking" className="btn-primary">Book Brake Service</Link></div></div></section></main>
+}

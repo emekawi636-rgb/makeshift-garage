@@ -1,0 +1,6 @@
+﻿import { Metadata } from 'next'
+import Link from 'next/link'
+export const metadata: Metadata = { title: 'Oil Change', description: 'Professional oil change service in Indianapolis. Premium oil and filters for optimal engine performance.' }
+export default function Page() {
+  return <main className="pt-32"><section className="container-custom py-16"><h1 className="heading-1 font-display text-white text-center mb-6">Oil Change</h1><div className="max-w-3xl mx-auto"><p className="body-text-lg mb-8">Keep your engine running smoothly with professional oil changes at Makeshift Garage. We use premium oil and quality NAPA filters to ensure optimal engine performance and longevity.</p><ul className="space-y-4 mb-12">{['Full synthetic, conventional, and high-mileage oil options','New oil filter (NAPA brand)','Multi-point vehicle inspection','Fluid top-off (coolant, transmission, brake, power steering)','Tire pressure check','Battery test'].map(i => <li key={i} className="flex items-start gap-3 text-slate-300"><span className="text-orange-500 mt-1">✓</span><span>{i}</span></li>)}</ul><div className="text-center"><Link href="/booking" className="btn-primary">Book Oil Change</Link></div></div></section></main>
+}

@@ -1,0 +1,6 @@
+﻿import { Metadata } from 'next'
+import Link from 'next/link'
+export const metadata: Metadata = { title: 'Engine Diagnostics', description: 'Advanced engine diagnostics in Indianapolis. We accurately identify and resolve check engine lights, performance issues, and more.' }
+export default function Page() {
+  return <main className="pt-32"><section className="container-custom py-16"><h1 className="heading-1 font-display text-white text-center mb-6">Engine Diagnostics</h1><div className="max-w-3xl mx-auto"><p className="body-text-lg mb-8">When your check engine light comes on or your vehicle is not performing as it should, our advanced diagnostic tools can pinpoint the exact issue quickly and accurately.</p><ul className="space-y-4 mb-12">{['Check engine light diagnosis','Full computer system scan','Fuel injection system analysis','Ignition system testing','Emissions system diagnostics','Performance and drivability assessment'].map(i => <li key={i} className="flex items-start gap-3 text-slate-300"><span className="text-orange-500 mt-1">✓</span><span>{i}</span></li>)}</ul><div className="text-center"><Link href="/booking" className="btn-primary">Schedule Diagnostics</Link></div></div></section></main>
+}

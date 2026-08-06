@@ -1,0 +1,11 @@
+﻿export const BUSINESS_NAME = 'Makeshift Garage'
+export const BUSINESS_PHONE = '(317) 426-2884'
+export const BUSINESS_PHONE_RAW = '+13174262884'
+export const BUSINESS_EMAIL = 'makeshiftauto@gmail.com'
+export const BUSINESS_ADDRESS = '3508 East Raymond Street, Indianapolis, IN 46203'
+export const BUSINESS_HOURS = 'Mon\u2013Fri 10am\u20135pm, Sat 10am\u20133pm'
+export const BUSINESS_FACEBOOK = 'https://www.facebook.com/makeshiftgarage/'
+export const GOOGLE_MAPS_EMBED = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3067.123456789!2d-86.143!3d39.741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMznCsDQ0JzI3LjAiTiA4NsKwMDgnMzQuOCJX!5e0!3m2!1sen!2sus!4v1234567890'
+export const SITE_URL = 'https://makeshiftgarage.com'
+export const SITE_DESCRIPTION = 'Premium auto repair & tire shop in Indianapolis, IN. Expert engine diagnostics, brake repair, oil changes, tire services, and more.'
+export const SITE_KEYWORDS = ['auto repair Indianapolis', 'tire shop Indianapolis', 'engine diagnostics', 'brake repair', 'oil change', 'wheel alignment']

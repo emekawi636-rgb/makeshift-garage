@@ -1,0 +1,17 @@
+{
+  "/page": "app/page.js",
+  "/testimonials/page": "app/testimonials/page.js",
+  "/faq/page": "app/faq/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/gallery/page": "app/gallery/page.js",
+  "/about/page": "app/about/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/booking/page": "app/booking/page.js",
+  "/services/oil-change/page": "app/services/oil-change/page.js",
+  "/services/tire-services/page": "app/services/tire-services/page.js",
+  "/services/engine-diagnostics/page": "app/services/engine-diagnostics/page.js",
+  "/services/fleet-services/page": "app/services/fleet-services/page.js",
+  "/services/battery-replacement/page": "app/services/battery-replacement/page.js",
+  "/services/ac-service/page": "app/services/ac-service/page.js",
+  "/services/page": "app/services/page.js"
+}

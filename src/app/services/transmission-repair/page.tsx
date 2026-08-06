@@ -1,0 +1,6 @@
+﻿import { Metadata } from 'next'
+import Link from 'next/link'
+export const metadata: Metadata = { title: 'Transmission Repair', description: 'Transmission diagnostics and repair in Indianapolis. Fluid changes, leak repair, and complete transmission service.' }
+export default function Page() {
+  return <main className="pt-32"><section className="container-custom py-16"><h1 className="heading-1 font-display text-white text-center mb-6">Transmission Repair</h1><div className="max-w-3xl mx-auto"><p className="body-text-lg mb-8">Your transmission is one of the most complex systems in your vehicle. Our experienced technicians provide expert diagnostics and repair for both automatic and manual transmissions.</p><ul className="space-y-4 mb-12">{['Transmission fluid change','Leak detection and repair','Solenoid replacement','Transmission mount replacement','Clutch repair and replacement','Complete transmission rebuild'].map(i => <li key={i} className="flex items-start gap-3 text-slate-300"><span className="text-orange-500 mt-1">✓</span><span>{i}</span></li>)}</ul><div className="text-center"><Link href="/booking" className="btn-primary">Book Transmission Service</Link></div></div></section></main>
+}
